@@ -15,6 +15,12 @@
   --button-text-color: #ffffff; */
   --table-row-alt-bg: #e6e6e0;
   --link-disabled-color: #b84d4d;
+  /* 中英混排字体栈：拉丁优先，中文回退 */
+  --font-sans: "Roboto", "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC",
+    "Source Han Sans SC", sans-serif;
+  --font-latin: "Roboto", "Helvetica Neue", Helvetica, Arial, "Segoe UI",
+    sans-serif;
   scroll-behavior: smooth;
 }
 

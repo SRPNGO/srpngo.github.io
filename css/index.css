@@ -27,6 +27,8 @@ nav {
   display: flex;
   align-items: center;
   background: #fff;
+  font-family: var(--font-sans);
+  font-weight: 400;
 }
 
 nav #logo {
@@ -211,6 +213,9 @@ footer {
   .external {
     display: flex;
     justify-content: center;
+  }
+  #welcome .welcome-data{
+    padding: 0.3rem 0;
   }
 }
 
